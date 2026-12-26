@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Josephus Game 🧮
 
@@ -41,3 +42,7 @@ python3 josephus.py
 ## Author
 
 Aimé Kapyamba
+=======
+# Josephus-game
+Josephus problem game written in python
+>>>>>>> 8d924b5db32b499a1ccb4d354702d84dbb5983e7
